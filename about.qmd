@@ -6,7 +6,7 @@ citation:
   title: "Data Documentation and Validation using R Tutorial"
   container-title: "LMU Open Science Center"
   url: https://lmu-osc.github.io/data-documentation-validation-R/
-  doi: "DOI HERE"
+  doi: "10.5281/zenodo.24979003"
   version: 0.1.0
 author:
   - name: Reema Gupta
